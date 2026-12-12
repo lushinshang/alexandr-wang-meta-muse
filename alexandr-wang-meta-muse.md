@@ -22,6 +22,8 @@ Wang 是 Meta 首位 Chief AI Officer（首席 AI 長），領導 Meta Superinte
 
 Muse 是 Meta 在 2026 年 9 月 8 日發布的個人 AI agent，官方說明由 Muse Spark 模型驅動（[Meta 官方發布公告](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/)）。Wang 在訪談裡把它講成「它不是聊天機器人，它是 agent，能替你做 agent 會做的事」（[21:06](https://www.youtube.com/watch?v=S6l3aRsecuE&t=1266s)）。
 
+台灣讀者現在也能用到它：據台灣媒體報導，Muse 於 2026 年 12 月 10 日在台灣上線（[經理人報導](https://www.managertoday.com.tw/articles/view/72980)）；這是媒體報導，本文未見 Meta 官方公告原文。訪談本身談的是產品如何做出來，不是台灣版。
+
 ![概念插畫：桌上一張粗糙的紙模型，旁邊三個手機畫面從空白線框逐步變成完整版面，右側一群只見背影的人舉著發亮的手機。](images/hero-16x9.webp)
 *插圖（AI 生成）。*
 
@@ -190,5 +192,6 @@ Wang 的說法是，原型很快，花時間的是磨到可靠；他用可檢查
 - [Alexandr Wang：Meta 官方人物頁](https://www.meta.com/about/leadership/alexandr-wang/)
 - [Meta 2026 年第三季財報（2026-10-21）](https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx)
 - [Meta 2026 年第三季財報電話會議逐字稿（2026-10-21）](https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf)
+- [台灣可以用 Meta Muse 了！AI 代理怎麼用？（經理人）](https://www.managertoday.com.tw/articles/view/72980)——台灣媒體報導，Muse 於 2026-12-10 在台灣上線。
 - [Scale AI 公告 Meta 投資（2025-06-12）](https://scale.com/blog/scale-ai-announces-next-phase-of-company-evolution)
 - [Claude Opus 4.5 官方公告（2025-11-24）](https://www.anthropic.com/news/claude-opus-4-5)
