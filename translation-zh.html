@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230f7b6c%27/%3E%3Cpath d=%27M12 46 26 30l8 8 18-22%27 stroke=%27white%27 stroke-width=%277%27 fill=%27none%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E">
+<title>Alexandr Wang × David Senra 訪談（非官方繁中譯文）</title>
+<meta name="description" content="David Senra × Alexandr Wang 訪談全文繁中譯本；非官方翻譯。">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="Alexandr Wang × David Senra 訪談（非官方繁中譯文）">
+<meta property="og:description" content="David Senra × Alexandr Wang 訪談全文繁中譯本；非官方翻譯。">
+<meta property="og:image" content="https://lushinshang.github.io/alexandr-wang-meta-muse/images/og-hero.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="封面：Wang 估計約兩週做出 Muse 原型，約七個月才上線；長條圖對照約兩週與約七個月，數字為 Wang 自述的估計。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Alexandr Wang × David Senra 訪談（非官方繁中譯文）">
+<meta name="twitter:description" content="David Senra × Alexandr Wang 訪談全文繁中譯本；非官方翻譯。">
+<meta name="twitter:image" content="https://lushinshang.github.io/alexandr-wang-meta-muse/images/og-hero.jpg">
+<meta property="og:url" content="https://lushinshang.github.io/alexandr-wang-meta-muse/translation-zh.html">
+<style>
+:root{
+  --bg:#f9f7f4; --surface:#fffdf9; --ink:#1a1a1a; --muted:#5f5b54; --line:#e4dfd6;
+  --accent:#0f7b6c; --accent-ink:#0b5c51; --note:#f0ebe1; --code:#ece6d8; --link:#1f5f99;
+  --card:#fff6e8; --card-line:#e8c99a; --shadow:0 6px 24px rgba(40,30,10,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#1b1a18; --surface:#26241f; --ink:#ece8de; --muted:#aaa497; --line:#3a3730;
+    --accent:#4fc1ad; --accent-ink:#7fd6c6; --note:#2f2c25; --code:#33302a; --link:#8fbde8;
+    --card:#2d2820; --card-line:#5b4a30; --shadow:0 6px 24px rgba(0,0,0,.35);}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;
+  font:17px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;letter-spacing:0}
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:#fff;padding:8px 14px;z-index:300}
+.skip:focus{left:8px;top:8px}
+nav.toc{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.toc ul{list-style:none;margin:0 auto;padding:0 16px;max-width:1120px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;
+  white-space:nowrap;-webkit-overflow-scrolling:touch;min-height:52px;align-items:center}
+nav.toc ul::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-block;padding:8px 12px;border-radius:999px;color:var(--muted);text-decoration:none;font-size:14px;min-height:36px}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--note);color:var(--ink)}
+a{color:var(--link);overflow-wrap:anywhere}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.page{max-width:1120px;margin:0 auto;padding:0 20px 80px}
+header.hero{padding:56px 0 8px;text-align:center}
+.eyebrow{margin:0 0 8px;color:var(--accent-ink);font-weight:700;letter-spacing:0;font-size:14px}
+h1{margin:0 auto 14px;max-width:820px;font-size:clamp(1.7rem,1.2rem + 2vw,2.6rem);line-height:1.3;text-wrap:balance}
+.byline{margin:0 0 6px;color:var(--muted);font-size:14px}
+.video-link{margin:0 0 28px;font-size:14px}
+figure{margin:32px 0}
+figure img{display:block;width:100%;height:auto;aspect-ratio:var(--ar-d,16/9);object-fit:contain;border-radius:12px;
+  box-shadow:var(--shadow);background:var(--surface);cursor:zoom-in}
+@media (max-width:640px){figure picture img{aspect-ratio:var(--ar-m,9/16)}}
+@media (max-width:640px){figure.hero-figure picture img{max-width:300px;margin:0 auto}}
+figure.hero-figure{max-width:720px;margin-left:auto;margin-right:auto}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+p.figcap{margin:-18px auto 1.4em;text-align:center;font-size:14px;color:var(--muted)}
+figcaption{margin:10px auto 0;max-width:720px;font-size:14px;line-height:1.55;color:var(--muted);text-align:center}
+article{max-width:720px;margin:0 auto}
+article figure.section-figure{margin-left:50%;transform:translateX(-50%);width:min(860px,calc(100vw - 32px))}
+h2{margin:56px 0 12px;font-size:1.55rem;line-height:1.4;scroll-margin-top:72px;text-wrap:balance;
+  border-left:5px solid var(--accent);padding-left:14px;margin-left:-19px}
+h3{margin:36px 0 8px;font-size:1.2rem;line-height:1.45}
+p{margin:0 0 1.1em}
+ul,ol{margin:0 0 1.2em;padding-left:1.4em}
+li{margin:.35em 0}
+strong{font-weight:700}
+code{background:var(--code);padding:.1em .4em;border-radius:5px;font:0.9em ui-monospace,SFMono-Regular,Menlo,monospace;word-break:break-word}
+section.summary-card{background:var(--card);border:1px solid var(--card-line);border-radius:14px;padding:6px 22px 10px;margin:24px 0 8px;box-shadow:var(--shadow)}
+section.summary-card h2{margin:14px 0 8px;font-size:1.2rem;border-left:0;padding-left:0;margin-left:0}
+section.summary-card p{margin:0 0 .8em;font-size:16.5px}
+ol.takeaways{padding-left:1.6em}
+ol.takeaways li{margin:.8em 0;padding-left:.2em}
+ol.takeaways li::marker{color:var(--accent-ink);font-weight:700}
+ul.sources li{overflow-wrap:anywhere}
+aside.note{background:var(--note);border-left:4px solid var(--accent);border-radius:8px;padding:12px 16px;margin:0 0 1.6em;font-size:15px;color:var(--ink)}
+aside.note p,aside.note ul{margin:0 0 .6em}
+aside.note ul{padding-left:1.3em}
+figure.diagram{margin:28px 0}
+.mermaid-scroll{overflow-x:auto;max-width:100%;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;-webkit-overflow-scrolling:touch}
+.mermaid-scroll pre{margin:0;font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre;color:var(--ink)}
+.mermaid-scroll svg{display:block;margin:0 auto;height:auto;max-width:100%}
+.table-scroll{overflow-x:auto;margin:0 0 1.6em;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.table-scroll table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px;line-height:1.55}
+.table-scroll th,.table-scroll td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.table-scroll th{background:var(--note);font-weight:700}
+.table-scroll tr:last-child td{border-bottom:0}
+.table-scroll td.k{font-weight:600;white-space:nowrap}
+.table-scroll td.nw{white-space:nowrap}
+.table-scroll.wide{margin-left:50%;transform:translateX(-50%);width:min(1040px,calc(100vw - 32px))}
+@media (max-width:640px){.table-scroll.wide{margin-left:0;transform:none;width:auto}}
+@media (max-width:640px){
+  .table-scroll{overflow-x:visible}
+  .table-scroll table{min-width:0}
+  .table-scroll thead{position:absolute;left:-9999px}
+  .table-scroll tr,.table-scroll td{display:block}
+  .table-scroll tr{padding:10px 12px;border-bottom:1px solid var(--line)}
+  .table-scroll tr:last-child{border-bottom:0}
+  .table-scroll td{padding:2px 0;border:0}
+  .table-scroll td.k{color:var(--accent-ink);white-space:normal}
+  .table-scroll td.nw{white-space:normal}
+  .table-scroll td::before{content:attr(data-label) "：";font-weight:700;color:var(--muted);font-size:13px}
+}
+
+p.lede{margin:0 auto 10px;max-width:760px;color:var(--muted);font-size:16px;line-height:1.65}
+footer{max-width:720px;margin:64px auto 0;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.lightbox{display:none;position:fixed;inset:0;z-index:200;background:rgba(20,18,14,.9);align-items:center;justify-content:center;padding:24px}
+.lightbox.is-open{display:flex}
+.lightbox img{max-width:96vw;max-height:90vh;width:auto;height:auto;border-radius:8px;box-shadow:0 12px 48px rgba(0,0,0,.5);background:#fff}
+.lightbox button{position:absolute;top:14px;right:14px;min-width:44px;min-height:44px;padding:8px 14px;border:0;border-radius:999px;
+  background:#fff;color:#222;font-size:15px;cursor:pointer}
+@media (max-width:760px){
+  h2{margin-left:0;border-left:0;padding-left:0;border-top:3px solid var(--accent);padding-top:10px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .page{padding:0 16px 64px}
+  header.hero{padding-top:36px}
+  h2{font-size:1.35rem}
+  section.summary-card{padding:4px 16px 8px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<nav class="toc" aria-label="章節導覽"><ul><li><a href="#sec-1" title="章節 1：Muse 背後的願景（00:00）">1·00:00</a></li><li><a href="#sec-2" title="章節 2：個人 agent 的潛力（01:32）">2·01:32</a></li><li><a href="#sec-3" title="章節 3：一次對話抵三年心理治療（03:34）">3·03:34</a></li><li><a href="#sec-4" title="章節 4：七個月打造 Muse（05:46）">4·05:46</a></li><li><a href="#sec-5" title="章節 5：Meta 為何押注個人 AI（09:16）">5·09:16</a></li><li><a href="#sec-6" title="章節 6：Mark 對改進產品的執著（16:51）">6·16:51</a></li><li><a href="#sec-7" title="章節 7：Muse 何時可上線（20:15）">7·20:15</a></li><li><a href="#sec-8" title="章節 8：好產品要有單一觀點（23:32）">8·23:32</a></li><li><a href="#sec-9" title="章節 9：用迷因讓 Meta 變酷（25:56）">9·25:56</a></li><li><a href="#sec-10" title="章節 10：對 agent 建立信任（34:38）">10·34:38</a></li><li><a href="#sec-11" title="章節 11：人類野心的未來（38:43）">11·38:43</a></li><li><a href="#sec-12" title="章節 12：Mark 改變一切的電話（45:22）">12·45:22</a></li><li><a href="#sec-13" title="章節 13：從 Scale 到 Meta（52:13）">13·52:13</a></li><li><a href="#sec-14" title="章節 14：從零重建 AI 實驗室（55:19）">14·55:19</a></li><li><a href="#sec-15" title="章節 15：從創辦人到教練（58:13）">15·58:13</a></li><li><a href="#sec-16" title="章節 16：19 歲生日派對的未來富豪（65:55）">16·65:55</a></li><li><a href="#sec-17" title="章節 17：鑽石開採與蓋摩天大樓（68:04）">17·68:04</a></li><li><a href="#sec-18" title="章節 18：為何有 200 多位直屬下屬（69:21）">18·69:21</a></li></ul></nav>
+<div class="page">
+<header class="hero">
+<p class="eyebrow">全文譯本（非官方）</p>
+<h1>Alexandr Wang × David Senra 訪談（非官方繁中譯文）</h1>
+<p class="byline">原節目：David Senra，2026-10-11　譯本整理：2026-12-12</p>
+</header>
+<main id="main"><article>
+<aside class="note"><p>非官方翻譯，由 AI 模型翻譯與審校，未經人工校稿；英文來源為機器字幕。原節目版權屬 David Senra 與其節目，若有出入以原片為準。</p><p>本頁字幕由 AI 模型處理：翻譯與初稿 Claude Haiku 5.5，逐章修詞與統審 Claude Sonnet 5.5，少數句子由 agy Gemini 4 Hydrogen 聽音複核後修正；未經人工逐句校稿，英文為機器字幕，仍可能有誤。少數句子的中文依聽音結果修正，與英文機器字幕用字不同。</p></aside>
+<p>原影片：<a href="https://www.youtube.com/watch?v=S6l3aRsecuE" target="_blank" rel="noopener noreferrer">David Senra，2026-10-11</a></p>
+<p>本機其他頁面：<a href="index.html">深度導讀</a>　<a href="player.html">雙語字幕播放器</a></p>
+<hr>
+<h2 id="sec-1">章節 1：Muse 背後的願景（00:00）</h2>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2s" target="_blank" rel="noopener noreferrer">00:02</a> - 跟我說說 Muse 的歷史。- 開始之前最先要談的，大概是我們在創立 Meta 超級智慧實驗室（MSL）時的願景是什麼。我們創立它的時候，Mark 發表了一份備忘錄，名為「個人超級智慧」，我、Nat Friedman 和其他許多人都與他密切合作撰寫。整個概念是：我們要怎麼打造 AI？我們要怎麼打造真正能讓我們每個人的生活變得更好的強大 AI？廣義來說，我們要怎麼打造真正能提升人類體驗的東西？</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=34s" target="_blank" rel="noopener noreferrer">00:34</a> 在那份備忘錄裡，我們談到了許多想法，我認為我們基本上已經暗示了 Muse 最終會成為的許多樣貌。但我們在非常非常早期就已經隱約提到了。這是在 2025 年 6 月，當時真正的代理程式（agent）還沒有以任何有意義的方式出現。2025 年夏天，AI 的處境完全不同。但那正是我們想要朝著打造的方向。那是 MSL 的使命，也是我們真正想把一切帶往的方向。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=64s" target="_blank" rel="noopener noreferrer">01:04</a> 接著我們基本上就是開始著手建構模型，因為開發任何這類前沿模型的端到端流程，需要很多很多很多個月。你得經歷整個過程：必須建構完整的技術堆疊，必須產出資料集，必須對模型進行預訓練，然後再對模型進行後訓練。為此你必須建構一整套技術堆疊。這是一個非常冗長的端到端流程，某種意義上就像整條生產線。今年年初，</p>
+<h2 id="sec-2">章節 2：個人 agent 的潛力（01:32）</h2>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=92s" target="_blank" rel="noopener noreferrer">01:32</a> Opus 4.5 顯然真正讓許多人（包括我們）看見 agent 的未來可能是什麼樣子，或者說已經是什麼樣子，並真正把 agent 的潛力推到了最前線。而 OpenClaw 也正在今年年初興起。我認為，我密切合作過的 Nat Friedman，是 MSL 內第一個與 OpenClaw 合作並試用 OpenClaw 的人。他的體驗，我會形容為介於驚恐與狂喜之間。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=127s" target="_blank" rel="noopener noreferrer">02:07</a> 我認為他是真的全力投入。他完全信任它。他講過其中一些故事，他在 Stripe Sessions 的訪談中談到了這些，說他告訴自己的 OpenClaw 他想多喝點水，然後他的 OpenClaw 會透過監視器畫面看著他，確保他有在喝水，並告訴他做得好。他還有很多很多這類瘋狂的故事。這也讓你意識到，哇，這裡正在發生的事情相當神奇。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=160s" target="_blank" rel="noopener noreferrer">02:40</a> 我記得 Nat 跟我說過的一件事，也是我印象最深的事之一：他說，「我認為這裡真的有些東西。」我不確定，但早期採用者 Nat Friedman 是相當不錯的指標，因為他早年是 Stripe 最早的客戶之一，之後也很早就投入了許多開源開發者相關的事物。他還協助打造了 GitHub Copilot 以及許多其他產品。所以，那是一個明確的訊號。我當時心想，好，個人 agent 整體來說顯然有些相當神奇的地方，</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=190s" target="_blank" rel="noopener noreferrer">03:10</a> 但當你真正信任個人 agent，並把它帶進生活裡，它就有能力做到很多事。聽完這些瘋狂的故事後，我開始非常深入地使用它。我想有好幾週的時間，我們兩人每有空閒片刻，就都在跟各自的 OpenClaw 對話，真正沉浸於個人 agent 可能的樣貌。</p>
+<h2 id="sec-3">章節 3：一次對話抵三年心理治療（03:34）</h2>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=214s" target="_blank" rel="noopener noreferrer">03:34</a> - 你最初的反應是什麼？狂喜還是恐懼？- 當時的 Nat，他打造了一個提示詞（prompt），基本上可以對你本人進行完整的心理分析。那是多輪深入的心理探問。他基本上寫了這個提示詞，讓你在 OpenClaw 裡使用。我認為那是我在自己的 OpenClaw 上做的最早幾件事之一。那大概相當於三年的心理治療，全部壓縮在這一刻。- 等等，我很好奇，為什麼你第一次接觸 OpenClaw 時，這是你最早做的事情之一？</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=250s" target="_blank" rel="noopener noreferrer">04:10</a> - 我下載了它、安裝了它，然後 Nat 說：「喔，你應該做這個。」我當時就坐在他旁邊，心想：「喔，好，我就照你說的做。」- 好。 - 然後就是這段瘋狂的經歷。- 等等，不過請再多說一點那段瘋狂的經歷。- 喔，嗯，那真的非常激烈。我的意思是，那又一次相當於三年的心理治療，因為就是一輪接一輪深入的心理探問。因為它還掌握了我的其他資訊。它可以存取我的電子郵件和大量照片，還能去查找其他資訊，並把這些全部整合起來。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=282s" target="_blank" rel="noopener noreferrer">04:42</a> 在那個過程中，我非常脆弱。那是在 2 月。我認為我們兩人都得出了一個共同結論：這裡顯然正在發生某些非常特別的事。當時我們兩人都寫了備忘錄。我寫了一份關於……的備忘錄。這兩份備忘錄我們都送交到了 Meta 董事會，因為不知為何，那正是董事會議季。我寫的備忘錄談到，我認為在許多方面，這會是最終的消費性產品，</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=314s" target="_blank" rel="noopener noreferrer">05:14</a> 而超級 agent 就消費性產品而言，在許多方面都是一個明確的終點。然後他寫了一份名為……的備忘錄。他其實寫了兩份，名字非常好記：「The Claw is the Law」和「Trust is a Must」，這兩份最終定義了我們打造這些產品的許多核心理念。所以我們得出了這個結論，那是在 2 月。這裡有某些非常重要的東西。接著我們的團隊，在</p>
+<h2 id="sec-4">章節 4：七個月打造 Muse（05:46）</h2>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=346s" target="_blank" rel="noopener noreferrer">05:46</a> 大約兩週內打造出一個原型，並向董事會展示。就像是一個非常快速的循環，許多最終進入 Muse 產品的決策，在第一個原型裡就已經存在了。Jollybot 已經在那裡了。Muse Charm 的早期版本也出現在那次最初的會議上。並非所有想法和所有分頁都在，但其中很多都已經存在。然後，從那時起，顯然，那是 2 月。我們在 7 個月後推出產品，期間是把這個原型變成產品的過程，非常非常困難，</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=381s" target="_blank" rel="noopener noreferrer">06:21</a> 原型有時能運作，很神奇，但大多數時候無法運作，而且經常壞掉，從那裡走向一個高度可靠的東西，某種經過精心打磨的消費性產品，我們有信心把它貢獻給消費者世界。那是一段非常漫長、也相當痛苦的過程。我認為……- 在談到那裡之前，我想回到你們寫出原型這件事。你們在一到兩週內打造出原型。你們把它拿給董事會看。在這一切中，Mark 扮演什麼角色？</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=413s" target="_blank" rel="noopener noreferrer">06:53</a> - 他和我們所有人同時經歷著這個產品那種狂喜與恐懼交織的感受。我想他在多次訪談中談過這件事，我想他把它用在家裡的許多事情上，他和孩子一起使用，也用在他的 MMA 訓練上。他讓它觀看自己做 MMA 訓練的影片，它會給他改進的建議。也有一些員工會議。順帶一提，這在 Meta 的許多團隊裡成了一種風氣，</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=447s" target="_blank" rel="noopener noreferrer">07:27</a> 就是在員工會議上問：「你和你的 agent 有過什麼瘋狂的經歷？」同樣，這是在 2 月。回頭想想整個循環非常有意思，因為 OpenClaw 這個現象顯然曾達到高峰，然後……- 消失了。- 對。它沒有持續下去，我認為很多人都有過這種經歷，就是……你會有一些神奇的時刻，但大多數時候效果並不好，而且問題一大堆。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=480s" target="_blank" rel="noopener noreferrer">08:00</a> 然後它就逐漸沉寂了。所以我認為，打造這個產品的一部分，其中很多重點在於 就是要怎麼把它變成一個真正可靠的消費體驗，讓你有信心把它呈現在 隨著時間推移、數十億人面前，並且有信心大多數人都會有很棒的體驗？- 為什麼你們能做到，而 OpenClaw 的開發者沒能做到？- 首先，我認為我們非常尊重 Peter Steinberger，以及所有為 OpenClaw 做出貢獻的人。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=510s" target="_blank" rel="noopener noreferrer">08:30</a> 我認為 Peter 絕對是一位有遠見的人。他那絕妙的腦袋裡發生的事，創造出了 OpenClaw，我認為這很神奇。我認為，讓 Muse 如此神奇的，或許是那些不起眼的部分，就是真正地埋頭苦幹 把所有細節一一打磨，讓模型加產品的整體體驗真正出色。我們對模型本身也做了很多很多次迭代。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=541s" target="_blank" rel="noopener noreferrer">09:01</a> 廣義來說，我們讓整體模型路線圖朝向建構個人超級智慧，當然，也包括個人 agent，就像……- 請再多談談這點，以及它如何與你們其他競爭對手區隔。- 對。嗯，這個嘛，算是……- 這其實非常有意思。</p>
+<h2 id="sec-5">章節 5：Meta 為何押注個人 AI（09:16）</h2>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=556s" target="_blank" rel="noopener noreferrer">09:16</a> - 對。回到當時的情境其實很有幫助，因為如果你回到今年年初，2 月時，Opus 和 Claude 在程式開發上遠遠領先於其他所有人，而且迅速爆紅。那是 Anthropic 在整個產業中某種程度上開始全面接管的起點。整體來說，我認為那是一個非常令人害怕的時刻。我們當時就是覺得：「哇，他們在程式開發上領先太多了。」接著，顯然他們擁有 Mythos，並且確立了明顯的領先優勢。我認為業界的普遍看法是，程式開發 agent 是唯一重要的產品形態，</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=591s" target="_blank" rel="noopener noreferrer">09:51</a> 或者可能是唯一重要的技術，或是先進 AI 唯一重要的能力。業界有一股強大的動力，就是直接擠進這個應用場景，與 Anthropic 在程式開發 agent 上競爭。因為我們的經驗，以及我認為圍繞著個人 agent 這個概念、並退一步來看所形成的信念，我認為我們一開始之所以要做個人超級智慧，是因為我們也相信，這正是 Meta 獨具優勢能做到的事。這點我們可以再多談，但我認為因為這樣……</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=624s" target="_blank" rel="noopener noreferrer">10:24</a> - 那我們現在就來談這個。- 好。 - 那就來講 weave 吧。- 我認為在整個 Scale 和 Meta 的交易發生之前，我最早跟 Mark 說的事情之一是，「我認為如果我們擁有 AGI 或 ASI，或不管你想怎麼稱呼它，Meta 其實是一家非常特別的公司，因為 AI 的承諾之一是，對我們每個人來說，都有想做的事和必須做的事混在一起。而 AGI 的承諾是，我們幾乎不會再花時間在必須做的事情上，因為 AI 會開始替我們處理很多這類事情，</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=661s" target="_blank" rel="noopener noreferrer">11:01</a> 我們就能把所有時間花在想做的事情上。」對我來說，Meta 的產品代表的就是我們都想做的事。就像我使用 Instagram、WhatsApp 或 Facebook，這些產品代表了我……我追蹤我的興趣、我的嗜好，也追蹤我的朋友和我在意的人。Meta 的產品範疇涵蓋的，正是我們想花時間做的那個領域。我認為從長遠來看，Meta 在這一切中會是驚人的贏家。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=696s" target="_blank" rel="noopener noreferrer">11:36</a> 這是我最早對 Meta 和超級智慧的看法之一，之後這些想法大多進入了個人超級智慧這個概念。你知道，這可以從幾個角度來看。一個角度是：公司的傳承是什麼？Meta 的傳承是讓人們與朋友和家人連結，幫助他們發掘自己的興趣。這些都是非常人性的事。還有另一個，你也可以從商業角度來看，也就是 Meta 的分發能觸及每天使用其應用程式的 35 億人，</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=730s" target="_blank" rel="noopener noreferrer">12:10</a> 而 Meta 理所當然會成功的領域是消費者 AI。- 不是工作。不是程式開發。是個人的。- 對，沒錯。所以，廣義來說，個人 agent、個人 AI 和消費者 AI，一直是我們認為 Meta 能做出非常特別之事的領域。所以，這就把我們帶到了 2026 年初。- 現在你們有了原型，也獲得了支持，大家都知道，Mark 也加入了，而你們現在要花 7 個月的時間，艱難地打磨這個產品。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=767s" target="_blank" rel="noopener noreferrer">12:47</a> - 對。當時有點像是有一種陰影籠罩著，就是，哦，個人 agent，它們來了又去了。我們始終覺得，那是因為體驗還不夠完美、還沒有打磨到位，諸如此類。但我們知道，在開發這項產品時，這件事必須納入考量。我們聚焦了模型開發的路線圖。首要重點，或其中一個首要重點，是打造個人 agent。我們有一些很長的試算表，列出數百個甚至數千個不同的……</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=801s" target="_blank" rel="noopener noreferrer">13:21</a> 不是數千個，而是 100 多項具體的行為與能力，我們知道模型必須具備這些，才能打造理想的個人 agent。這個過程非常、非常細緻。之後隨著時間推移，我們為所有這些項目建立了評測（evals）。我們摸索出如何訓練模型，讓它在每一項上都非常、非常出色。我們會有這樣的檢討會議，看著那份試算表，找出我們表現不佳的項目，並確保持續改進。我們採用了這套非常細緻的流程，慢慢持續改進，把模型的每個稜角都打磨掉，好讓它能支撐這項產品。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=834s" target="_blank" rel="noopener noreferrer">13:54</a> - Meta 的文化也是這樣嗎？這種對產品不斷打磨的做法？- 對，Meta 的很多文化就是：一旦你知道要衡量什麼，就會有非常有才華的人，你可以針對那些東西做最佳化。你可以把所有細節都打磨到位。你可以把那些東西做得非常出色。我覺得在 AI 之前的消費性產品時代，- 嗯哼。- 很大一部分是關於如何最佳化你的轉換率、如何最佳化推薦率，以及如何最佳化入門流程的每個環節。就是怎麼把這一切都做到完美？</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=864s" target="_blank" rel="noopener noreferrer">14:24</a> 然後我覺得在 AI 時代，這種做法很多，尤其是對 Muse 而言，就是把模型的每個細節都打磨到完美，以符合產品需求。- 我想跟你們介紹本節目的主要贊助商 Ramp。我最近讀了很多關於 SpaceX 的內容。SpaceX 是全球最有價值的企業之一，而 SpaceX 歷史中的一個主要主題，就是持續挑戰並質疑自身的成本。Ramp 協助許多全球最具創新力的企業，正是做這件事。Ramp 上的中位數公司，把支出降低了 5%，</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=895s" target="_blank" rel="noopener noreferrer">14:55</a> 而 SpaceX 展現的一點是，對控制成本宗教般的虔誠投入，確實能幫助提升營收，因為你能追求原本做不到的機會。我們在 Ramp 的資料中也看到了這一點。Ramp 上的中位數公司，營收也成長了 16%。所以當你的業務使用 Ramp，而你的競爭對手沒有，你就擁有一項隨時間不斷累積的巨大競爭優勢。Ramp 是唯一一個專為讓你的財務團隊更有效率、更開心而設計的平台。我認識的許多頂尖創辦人與執行長，都在 Ramp 上經營他們的業務。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=928s" target="_blank" rel="noopener noreferrer">15:28</a> 我自己的業務也在 Ramp 上運作，你也應該用。前往 ramp.com，了解他們如何幫助你的企業節省時間、節省成本，並提升營收。網址是 ramp.com。Deel 是最優秀的創辦人把全世界變成人才庫的方式。我研究歷史上最偉大的創辦人如何經營，已經十年了，而他們有一個共通點，就是了解招募與聘用頂尖人才，是你最重要的優先事項。A 級人才會認出其他 A 級人才，這就是為什麼 Ramp、Shopify、ElevenLabs、Uber 和 DoorDash 等頂尖公司都使用 Deel。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=959s" target="_blank" rel="noopener noreferrer">15:59</a> 我認識的許多頂尖創辦人，在使用 Deel 的產品後，都親自投資了 Deel，他們發現，Deel 是全世界在建構全球聘僱基礎設施方面做得最好的公司。Deel 能幫助你的企業聘用、支付及管理世界上任何地方的任何工作者，讓你能留住任何地方的頂尖人才，並把剩下的時間專注在你最擅長的事上：為客戶創造價值。ElevenLabs 的創辦人對 Deel 能為你的公司帶來的價值，有很好的描述。他說：「我們創立 Eleven Labs，是為了打破語言與溝通的障礙。有了 Deel，讓我們能在任何地方聘用並支援傑出人才，我們就能加速創新，把更多聲音、故事與想法，帶到世界的每個角落。」</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=999s" target="_blank" rel="noopener noreferrer">16:39</a> Deel 已獲得超過 40,000 家公司信任，並快速成長中。前往 deel.com/senra，了解他們如何幫助你的企業。網址是 deel.com/senra。</p>
+<h2 id="sec-6">章節 6：Mark 對改進產品的執著（16:51）</h2>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1011s" target="_blank" rel="noopener noreferrer">16:51</a> - 你有沒有看過 Colossus 上那篇寫 Zuck 的人物專題？是 Jeremy Stern 寫的。- 我看過了。老實說，太長了，我沒讀完。但…… - 它有 15,000 字。我剛請 Jeremy 上過這個節目。他是我最喜歡的作家。- 我有看過。我有看過那篇訪談，對。- 對，我覺得他現在寫的，是全球關於創業家與投資人最好的人物專題。我覺得他在這件事上，真的是全球最頂尖的。但在那篇文章裡，Zuck 說到他相對於——我想是 Elon 和 Sam Altman——的優勢。他就說：「聽著，我的技能組合一點都不性感，但我真的很擅長組建團隊，然後在很長一段時間裡慢慢改進產品。」</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1045s" target="_blank" rel="noopener noreferrer">17:25</a> 至於相對於 Elon、Sam Altman 和其他人，他說：「我不會失去對公司的控制，而且我不需要再募資。所以我可以一直做這件事，做很長很長的時間。」我腦中浮現的，就是那篇人物專題的這一段，當你在談這段長達 7 個月、努力打磨與打造 Muse 的過程時。- 我覺得完全正確。我覺得這需要極大的耐心。我的意思是，7 個月聽起來或許不算太長，但 AI 的節奏很兇猛。- AI 時間的 7 個月。- AI 時間的 7 個月，換成非 AI 的時間，可能是 10 年。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1078s" target="_blank" rel="noopener noreferrer">17:58</a> 我想這對我們所有人都是如此，但我真正要稱讚 Mark 的地方是，這需要很大的耐心、克制，以及對過程的高度信任。你可以回頭看 Mark 在這整段期間，也就是 2 月到 9 月的財報電話會議上說了什麼。他會暗示我們正在打造個人 agent，而我們也沒有刻意隱瞞。我們確實在打造個人 agent，也公開談過，但我覺得公司內部在整個期間都有很多懷疑。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1113s" target="_blank" rel="noopener noreferrer">18:33</a> 很明顯，華爾街當時的主流敘事之一是：「天啊，Meta 只是在燒錢。」他們在 AI 上到底能不能做出任何成果？- 不只如此。說法是「Zuck 不可能在 AI 上贏。」這種說法在很長一段時間裡被一再重複。再回到 Jeremy Stern 寫他的那篇人物專題，他後來私下開始和競爭對手交談，包括一位前研究員，他現在在一家競爭對手那裡，以前曾與 Zuck 共事，現在則在另一間實驗室。他說：「我不想跟他競爭，因為 Mark 他媽的……」</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1144s" target="_blank" rel="noopener noreferrer">19:04</a> 我記得那句話是：「Mark 他媽的就是終結者。」他不會停下來，而且他……接著他談到，他的超能力之一，就是他永遠不滿意產品的現狀，所以他總想持續改進，但他不是混蛋。他絕對是獨裁者，但他不粗魯，也不太會破壞團隊的默契。他在文章中確實提到，團隊凝聚力對他來說極為重要。- 我覺得這樣沒問題。我覺得 Muse 最神奇的一點，是我們真的花了相當多時間，把每個細節都打磨到位，才正式推出產品。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1182s" target="_blank" rel="noopener noreferrer">19:42</a> 因為我覺得個人 agent 是有點處於刀鋒邊緣的產品領域，也就是，如果它能可靠地提供這些神奇的體驗，它就有潛力成為有史以來最偉大的消費性產品之一。但你面對的是模型，是非確定性的東西，是 agent。它們可能會壞掉。它們可能不可靠。比方說，如果人們有這些不可靠的體驗，就會覺得它很爛。這是那種事情之一：要讓產品達到足夠的品質與價值，才能與那麼多下載並使用它的人產生共鳴。</p>
+<h2 id="sec-7">章節 7：Muse 何時可上線（20:15）</h2>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1215s" target="_blank" rel="noopener noreferrer">20:15</a> - 我想再深入聊聊這個過程。我很好奇投入了多少資源、團隊有多大、有多少人在做這件事。你們有沒有任何資料？比方說，好，我用 Muse，有 9 次很棒的體驗、2 次不穩定或很爛的體驗，然後我就流失了？你們有關於這個的任何資訊嗎？- 你從今年初的許多其他 agent 產品，就能看出這點。幾乎每個人都從那些產品流失了，原因是它們不可靠。我們對 Muse 做了大量的使用者測試。我們進行了非常非常多輪測試，讓全新的人從頭下載並使用它，</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1251s" target="_blank" rel="noopener noreferrer">20:51</a> 親眼觀察他們的體驗是什麼樣子。Muse 的核心前提有很大一部分，而我認為真正打動人的地方，就是它跟大多數人過去在消費級 AI 上體驗到的是不一樣的東西。它不是聊天機器人，它是 agent，能替你做 agent 會做的事。我覺得對開發者來說，這有點是老生常談，因為他們過去就得下載 agent 並使用一段時間了。但對大多數人來說，光是那個「升級」的過程，就需要以非常周到的方式加以說明與引導。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1288s" target="_blank" rel="noopener noreferrer">21:28</a> 然後，我們當然確實看到，當……因為我們針對不同版本的模型與各種模型版本做過測試，並持續進行這些 A/B 測試。產品體驗對模型品質非常、非常敏感。它對模型能否可靠地執行這些任務、能否可靠地就這些任務與使用者溝通，都非常敏感，也對模型在需要指引時，能否可靠地回頭向使用者確認，非常敏感。- 那你們怎麼知道它準備好發布了？- 一部分是相當量化的，也就是我們設定了……</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1323s" target="_blank" rel="noopener noreferrer">22:03</a> 你回頭看看那份 100 多項的試算表。- 嗯。- 我們為其中每一列都設定了門檻：哪個門檻會阻擋上線，超過哪個門檻才算好。我們有許多檢查點，在 80 列上是綠燈，但在 20 列上是紅燈。我們知道那還不夠好。我們的第一個模型檢查點全部都是綠燈，那是經過特別訓練的 Muse Spark 1.3 版本。所以它有非常量化的部分，也有純粹體驗的部分，也就是我們實際試用了模型。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1354s" target="_blank" rel="noopener noreferrer">22:34</a> 我們能感覺到，它比我們先前迭代過的任何版本都好很多。- 回到你說的那 7 個月，有多少人在做這項產品？- 模型工作與產品工作加起來，總共不到 200 人。我想這聽起來很多，但在大公司的世界裡……- 考慮到這點，其實已經小很多了，對。- 人數不多。回頭想想，有點酷的是，我們知道這會是最重要的產品……我覺得整個管理團隊、所有人都知道，這可能會是 Meta 今年推出的最重要產品之一。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1389s" target="_blank" rel="noopener noreferrer">23:09</a> 但我覺得，我們在組織上有足夠的克制，確保這是一個非常小、專注的團隊在做，而且不讓它膨脹到公司大片人力都在參與的地步，因為我們知道它是一件單一的藝術品。它需要強而有力的觀點與專注，才能把它打磨成一個美麗的體驗。</p>
+<h2 id="sec-8">章節 8：好產品要有單一觀點（23:32）</h2>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1412s" target="_blank" rel="noopener noreferrer">23:32</a> - 多說一點這個。你為什麼會說它是單一的藝術品，以及需要單一的視角或觀點？- 我認為對來自大型組織的產品，常見一種批評，我覺得現在甚至開始困擾許多 AI 實驗室，是他們最後會變成某種 Frankenstein，幾乎像 Cronenberg 式的怪異大雜燴，混合了一大堆不同人的觀點、願景與信念。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1445s" target="_blank" rel="noopener noreferrer">24:05</a> 某種程度上這是 PM 的地獄，每個 PM 都有一個想要塞進產品裡的東西，然後這一切攪在一起，幾乎變成一杯果昔。使用者與消費者都感受得到。你能感覺到，當一個產品讓人覺得是很多不同的人在做，而且顯然有不同的人，各自的目標不同，所以就硬生生地湊在一起。Muse 必須是完全相反的，也就是只有一個清楚的觀點。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1477s" target="_blank" rel="noopener noreferrer">24:37</a> 它是一個一致的體驗，我們想把它帶給全世界。- 我很喜歡你這麼說，而這純屬巧合。我不知道這集什麼時候會播出，但我們錄製這集時，正好是 Steve Jobs 逝世 15 週年。當你想到一個擁有單一觀點的消費性產品，你當然會先想到 Steve。我讀過每一本關於 Steve 和 Apple 歷史的書，也在我另一個節目 Founders 裡做了大約 15 或 20 集關於他的內容。但我最喜歡用來描述 Steve 影響力的一句話是：「Apple 不過就是 Steve Jobs 的 10,000 條人生。」</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1510s" target="_blank" rel="noopener noreferrer">25:10</a> 產品都符合他的品味與觀點。他想在世界上看到什麼，最終端的使用者就得到什麼。- 就 Muse 的情況來說，Nat Friedman 值得很大的肯定。他的品味與感性最終決定並塑造了這個產品的樣貌。- 你們有談過有多少人在使用 Muse 嗎？你們有公開談這件事嗎，還是沒有？- 我們說過是數百萬，然後我轉推了其他人貼出的圖表</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1540s" target="_blank" rel="noopener noreferrer">25:40</a> 這些圖表暗示 Muse 是有史以來成長最快的消費級 AI 應用程式。- 所以你不會說出一個數字。- 我們說過數百萬，對。- 那麼，數百萬也可能是數億。- 對。- 那也是數百萬。你只是沒有把前面的數字加上去。</p>
+<h2 id="sec-9">章節 9：用迷因讓 Meta 變酷（25:56）</h2>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1557s" target="_blank" rel="noopener noreferrer">25:57</a> 我想談談，你最近在 X 上有點，我是帶著喜愛的心情這麼說，失控了。所以你會談到你的……這是行銷策略嗎？到底是怎麼回事？我覺得自從 Muse 推出後，你在公開發文上有明顯的不同。你到底在做什麼？- 這件事有幾個面向。- 這一定比 Scale AI 還好玩。你打造 Scale AI 的時候，一定也是這樣。我們等一下再談這個，但一定是。- 過去幾週是我職涯中最好玩的打造時光之一，對，這絕對是，而且我覺得有幾件事正在發生。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1589s" target="_blank" rel="noopener noreferrer">26:29</a> 其中一點是，我們覺得很重要，必須找到讓 Muse 突破的方法。回到這點，這是相當洶湧的一股，就像傾瀉而來的更新洪流。對大多數人來說，他們總是不斷被新的 AI 產品、新創公司、發布、各種模型轟炸，一個又一個新模型、新產品、新功能，就是這樣傾瀉不停的洪流。我們其實開過大型會議，全團隊一起討論這件事。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1619s" target="_blank" rel="noopener noreferrer">26:59</a> 當時的想法是：我們需要突破。當然，Meta 有很多分發管道，我們可以確保每個人都知道這件事，但這不足以讓它以有趣、引人入勝的文化方式突破，讓世界真正關注。我在生活中另外認識並成為了迷因創作者的朋友，我有一些這樣的朋友，我暱稱他們為我的「精神分裂朋友」，就是那種真的整天都在想迷因和網路、並且深諳其道的人。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1658s" target="_blank" rel="noopener noreferrer">27:38</a> - 我身邊有人迷上 Muse，也迷上你的 X 動態，他們相信你有一百個 Muse 在想迷因來為 Muse 造梗。- 不，是這樣……- 你就是有一群精神分裂的朋友，而且整天泡在網路上。- X 動態，僅供參考，確實就是我寫的每一則推文……有相當長一段時間，我真的很難在會議中專心，因為我會突然想到一個迷因，然後心想：「天啊，我得趕快發出去。」</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1688s" target="_blank" rel="noopener noreferrer">28:08</a> 那就像一些靈感迸發的時刻。我當時正和一位同事吃晚餐，吃到一半我突然想到：「等等，等等，我想通了。」然後我又發了另一個迷因……我幾乎覺得自己又變回工程師在解 bug，因為你可以感覺到什麼時候會突然開竅。對，其中一點是我們想讓它突破。另一件我覺得很重要的事是：我們要怎麼讓 Meta 重新變酷？因為不知為何，儘管歷來擁有 Instagram 和 Facebook 這樣了不起的文化軟體，</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1727s" target="_blank" rel="noopener noreferrer">28:47</a> Meta 有一段時間不酷，所以我們想讓 Meta 變得酷、有趣，也有點好笑。而那種失控的風格，是隨著時間有點自然而然形成的。Muse 剛推出時，我主要專注在推廣我看到的各種有趣用法。我轉推了數十個我看到的、別人使用 Muse 的有趣案例。後來，有一次因為我發文實在太多，有幾則推文我沒怎麼多想，就直接說：「去他的，發了再說。」</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1762s" target="_blank" rel="noopener noreferrer">29:22</a> 其中有些推文的表現非常好。- 你有看過那張「思考時間」對比「爆文」的圖表嗎？你有看過那張圖嗎？- 我沒看過，但我同意這點。有些東西我沒花太多時間。我就把它們發出去了。我甚至好幾個小時都沒看手機，然後心想：「哇，那則反應很好。」然後我想起關於網路的一件事，雖然不是特別刻意，但我記得網路獎勵冒險，也獎勵令人意外、超乎預期的東西。於是我就有點放飛自我了。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1792s" target="_blank" rel="noopener noreferrer">29:52</a> 我想我不少同事對此有些驚訝……我發迷因的那整週，Nat 說過一件事，他說：「你知道，我原以為我們會學到……」他在好幾場會議上都這麼說。他說：「我原以為我們會學到很多關於 Muse 使用者，以及大家怎麼用 Muse，結果我們其實只是學到很多關於 Alex 的腦袋。」那很好玩。我覺得自己是在汲取多年來累積的所有網路知識，運用到那些時刻。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1825s" target="_blank" rel="noopener noreferrer">30:25</a> 我覺得它其實……我們沒有追蹤資料，很難說，但我其實真心覺得它確實對成長有影響，這點還挺好笑的。- 我絕對認為有。我不斷聽到大家提起它，而我聽到的那些人，也都下載了這個應用程式，現在正在用。不過，回到你剛才說的。就像是：「嘿，我們有分發管道」，但這並不代表我們能做出讓人願意回來、真正黏著度高的東西。那你是怎麼用 Muse 做到這點的？- 我覺得就是，我們要怎麼把它做成一個能突破的產品？我想其中有幾個部分。但我覺得其中一點是，怎麼讓人體驗到神奇的時刻？</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1859s" target="_blank" rel="noopener noreferrer">30:59</a> 就是要怎麼盡早讓人在產品中獲得「哇」的時刻？我覺得這個產品很自然就適合這樣，因為它是 AI，能做的事很多。如果有人從來沒用過 AI agent，它能做很多會讓你驚喜的事。所以我想，這是其中很大的一部分。我覺得另一部分是，怎麼善用那些人們體驗到「哇」時刻的故事 並運用這些故事，讓產品真正發光、飛起來？</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1893s" target="_blank" rel="noopener noreferrer">31:33</a> - 那你是怎麼運用這些故事的？因為你們沒有為 Muse 投放廣告，對吧？- 我們投放過幾則廣告。我的意思是，說實話，我想一開始主要就是我轉推了非常多。- 對。- 就是，只要我看到有人做出關於 Muse 的有趣事情，我就會引用推文。- 我搞不懂為什麼 Anthropic 和 OpenAI 的廣告都這麼差，因為你記得，Anthropic 當時做了一個大型戶外廣告活動，而且全都在講他們自己。ChatGPT 也是一樣。他們會放上圖示（我甚至不覺得人們認得出那是 logo），然後只寫 Codex，畫面就是兩個人坐在桌前。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1925s" target="_blank" rel="noopener noreferrer">32:05</a> 我就心想：「這到底在搞什麼鬼？」明明你有這麼多使用案例。你只需要……你的廣告就是要展示產品的好處。- 對。- 就是這樣。- 對。- 你有數百萬個這樣的案例。就把那些拿去投廣告。這麼基本的道理，人們卻一再犯錯，這點很有意思。- 對。我覺得我們在打造 Muse 的過程中，以及在 Meta 打造各種東西時，一直反覆回到一個問題：為什麼會有人在乎？- 他們不在乎你或你的公司，他們在乎的是……每個人都是自利的。有一本很老的書。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1956s" target="_blank" rel="noopener noreferrer">32:36</a> 它叫做《Scientific Advertising》。它寫於 1900 年代初。這本書非常有價值，以至於在 1920 和 1930 年代，那個靠廣告代理公司賺最多錢的創辦人……這本書是由一位名叫 Claude Hopkins 的人寫的。他是那位創辦人最優秀的文案撰稿人。他說：「這些都是我的點子，我就是靠這些賺錢的。我要把這份手稿放進保險箱 20 年」，對吧？但本質上，這不是關於廣告，而是關於人性，而人性不會改變。- 對。- 他的核心論點就是，你的廣告都在講你自己，講你的產品，講「嘿，我有這個東西。」「買吧。」人們不在乎這些。他們是自利的。你只需要把它能為對方做什麼的那個技巧做好，然後直接以此為開場。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=1990s" target="_blank" rel="noopener noreferrer">33:10</a> - 對。- 確實有人採納了這個想法，那些想法寫於 1900 年代初，之後建立了龐大的公司，廣告代理公司的創辦人在 - 完全同意。- 50 年代、60 年代、70 年代，甚至直到今天。- 對，100%。我想，可以說有幾個洞見。首先，世界上大多數人根本不在乎 OpenAI、研究，或其他這些公司、研究，甚至不在乎我們或我們的研究，或其他什麼。他們在乎的是它能為自己做什麼。我們很幸運有這個吉祥物，就是那個小 Jolly 人。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2022s" target="_blank" rel="noopener noreferrer">33:42</a> 我記得那則推文，當時我心想：「哇，這個有後勁。」因為當時我正開車去上班，在路上的時候，我生成了一版拿著公事包的小人，然後推文寫：「MFW，我週一去上班。」我記得當時想：「這是我近期最好的推文之一。」然後我有點意識到，可以把他放進很多種情境裡。在那個過程中我有點意識到的一件事是，怎麼創造與你見過的任何產品行銷都截然不同的驚喜時刻？</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2060s" target="_blank" rel="noopener noreferrer">34:20</a> 我真的不記得上次有人大量使用大膽露骨的迷因來行銷產品是什麼時候了。我其實不知道以前有沒有人這樣做過，但我有點意識到：「哇，這個小傢伙我們可以這樣用。」而這點很有趣。這會引起一般人的好奇心。</p>
+<h2 id="sec-10">章節 10：對 agent 建立信任（34:38）</h2>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2078s" target="_blank" rel="noopener noreferrer">34:38</a> - 好，但這也許能提高知名度，甚至讓他們下載應用程式，可是應用程式裝進手機後，你要怎麼讓他們持續使用？- 真正喜愛這個應用程式的人，有一個循環，我們在二月時甚至就有這個循環，就是：你先給它一個小任務，它做到了，你就會覺得：「哇，它做到了。」然後你再給它一點更難的事，它又做到了，你就會想：「哇，它居然能做到？」它能做第一件事，也能做第二件事，然後你再給它一個稍微大一點的問題。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2114s" target="_blank" rel="noopener noreferrer">35:14</a> 這幾乎就像你和 AI agent 之間的一種信任跌落（trust fall），一開始你並不真的信任它，但你其實有點好奇，於是你會先試探性地交給它一點小事，然後一點比一點大、一點比一點大、一點比一點大。當然，我跟大學生聊天時，有些人使用 AI 的方式，就是完全的信任跌落。他們就是錄語音備忘、把腦中的想法一股腦倒給 AI，然後送出去，然後就完全信任 AI 幫他們整理所有想法、給出清楚的計畫，並想出明確的待辦事項等等。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2146s" target="_blank" rel="noopener noreferrer">35:46</a> 我覺得對 Muse 的成功使用者而言，真正的關鍵是讓他們進入這種信任跌落的過程，用它來處理稍微大一點的 事情，一次比一次更大，而且每一次它都能做好。- 我讀《Zero to One》時，找到了我最喜歡的一句話之一。那句話說：「我注意到最有力的模式是，成功的人會在意想不到的地方發現價值，而他們的做法是從第一性原理出發思考商業，而非套用公式。」AppLovin 在其廣告平台上正是這麼做的。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2178s" target="_blank" rel="noopener noreferrer">36:18</a> AppLovin 能讓你接觸到手機遊戲中超過十億名潛在新客戶。AppLovin 讓你能抓住全神貫注的注意力。AppLovin 廣告是全螢幕影片，平均觀看時長為 35 秒。這樣的留存率遠勝其他廣告平台，而且你幾分鐘內就能在 AppLovin 上線。你設定目標，AppLovin 就能達成。不需要複雜的設定，也不需要專業知識，而且 AppLovin 擴展得很快。他們可以把你的廣告投放在超過十億名潛在客戶面前。其他企業已看到立即的成效，每天的花費規模達到數十萬美元，營收也成長了數百萬美元。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2215s" target="_blank" rel="noopener noreferrer">36:55</a> 所以如果你想趕在所有競爭對手都進駐 AppLovin 之前快速起步，可以前往 applovin.com。網址是 applovin.com。- 我很好奇這其中有多少是靠口碑帶動的。所以，很明顯，跟你聊過之後，我無論如何都得下載這個 app，但真正勾起我興趣的是一位朋友，他傳給我他如何使用 Muse 的截圖。所以你下載這個 app 時，它其實不太會告訴你能做什麼。它有點開放式，就像一個開放式的文字輸入框。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2245s" target="_blank" rel="noopener noreferrer">37:25</a> 但我有位朋友經營的是一間千億美元等級的公司，他把證件忘在 FlexJet 上，然後他就開始操作，像是說：「嗯，我想要……」他跟 Muse 說：「我完全不想參與這個過程。你得想辦法把證件拿回來。去把證件拿回來。這是目標所在，而這是我現在的位置，然後把沿途的所有步驟都想清楚。」結果它安排了快遞，快遞過去了，不知怎麼通過他辦公室的安檢，上到他的辦公室。就是……然後我心想，天啊，這根本是最棒的行銷。就是 Muse 來回傳訊的三、四張截圖，他說：「我不想參與。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2277s" target="_blank" rel="noopener noreferrer">37:57</a> 你得全部搞定」，而它就一路自己想辦法搞定。- 你知道，這其實是……</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2284s" target="_blank" rel="noopener noreferrer">38:04</a> 我不確定這有多刻意……多少有點刻意，但現代產品行銷確實非常依賴截圖。我認為，要做出現代的消費性產品，它就必須在截圖裡也能發揮效果。截圖必須能「飛」起來，也就是說，無論是透過群組聊天、口碑，還是線上傳播。我認為這是其中很大的一部分。這並非刻意設計，但我認為截圖裡有那個小角色是很重要的，因為我覺得有 Jolly，</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2315s" target="_blank" rel="noopener noreferrer">38:35</a> 或是任何你的 Muse 出現在截圖裡，就能立刻傳達：這是一張 Muse 的截圖。這是你所能擁有的最好的行銷。</p>
+<h2 id="sec-11">章節 11：人類野心的未來（38:43）</h2>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2323s" target="_blank" rel="noopener noreferrer">38:43</a> - 那你整天都在用你的 Muse 嗎？也就是說，你個人實際上是怎麼用的？- 我大部分是用它來設定很多工作流程，然後我想很多時候也用在會議上。所以實際上，我想在我的「工作」（姑且這麼說）裡，我應該要專注、保持相當投入，並且與人互動。我設定了很多工作流程，並把它當作第二大腦。- 對，你在你寫的那篇貼文裡說過這個，而且很短，我記得上次看到大約有 550 萬次瀏覽。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2354s" target="_blank" rel="noopener noreferrer">39:14</a> 但你說……我很喜歡你描述 Muse 的方式。像是「如果每個人除了自己的心智之外，還有第二個心智」。- 我認為從哲學角度來看，這是最有趣的問題之一：當你擁有強大的 AI 時，身為人意味著什麼，以及這種關係是什麼樣子，會具體呈現為怎樣？不同的人對於這究竟是什麼樣子，有不同的看法。我想，恐懼的情境顯然是 AI 凌駕於我們之上，而我們只是在做它們所做的事；但也有其他世界，這種關係會不一樣。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2386s" target="_blank" rel="noopener noreferrer">39:46</a> - 在你繼續之前，那你個人的看法是什麼？- 我真的相信 Muse。我相信個人 agent會是長期的形態，因為人性就是會有欲望、渴望和夢想，我認為 AI 與像 Muse 這樣的個人 agent，會是讓我們達成這些目標並持續達成的機制與橋樑。然後人們會把夢想放得越來越大、越來越大、越來越大。孩子會夢想擁有自己的星系之類的東西，而 Muse 會幫助他們實現。就像，有段話是 Bezos 寫的，嗯，我想是他的其中一封股東信，內容是：</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2424s" target="_blank" rel="noopener noreferrer">40:24</a> 大意是：消費者最美好的地方，就是他們總是美好地不滿足，或類似的說法，對他們所擁有的選擇感到不滿意。這是我們與 AI 關係的一種模式。我認為還有其他模式。我認為 AI 會開始越來越多地參與科學發現的過程。我認為 AI 會開始越來越深入經濟的各個層面。但我確實相信這種長期形態：每個人都擁有一個支持他們、並實現他們所想要事物的 AI。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2457s" target="_blank" rel="noopener noreferrer">40:57</a> - 所以你認為 AI 基本上是在移除生活中所有笨拙的麻煩事，對吧？也就是我們不想做的那些事。我記得你在那篇文章裡說過類似的話：世界充滿了守門人和障礙，而 Muse 可以幫你繞過這些，不需要再花你任何時間，讓你能真正專注在你想做的事情上。- 我認為 Muse 能給每個人他們在童年時夢想過的成年人生。每個人小時候都有很大的想法和夢想，當他們想像自己的人生並在腦中演練時，</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2490s" target="_blank" rel="noopener noreferrer">41:30</a> 他們會想像自己可以成為太空人，或拯救地球，或改變世界，或任何其他事情，他們想得很大。但基於各種原因，等人們完成學業、進入職場，等他們在工作崗位上待了一段時間，那些希望、抱負，以及做夢的能力，幾乎都被抽乾了。- 不，是被打掉的。是生活把它打掉的。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2520s" target="_blank" rel="noopener noreferrer">42:00</a> - 我認為身為成年人，我們並不太明白自己全都像殭屍到了什麼程度。我們失去了能動性，也失去了我們的……我認為「抱負」（ambition）才是真正貼切的詞。廣義來說，AI 的一項承諾，而我認為透過像 Muse 這樣的產品，就是要讓這份能力從你小時候就持續下去。就像是，你還是孩子，有很大的夢想。善用 AI，幫助這些事情實現。然後把夢想放得更大，讓那些事情實現。把夢想放得更大，讓那些事情實現。而且有點像是體驗一種能動性的「手扶梯」，人生中能動性持續增加，而不是你擁有很多能動性，然後它被碾碎。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2559s" target="_blank" rel="noopener noreferrer">42:39</a> - 你知道我剛才聽你說話時想到什麼嗎？你稍早提到你和 Nat Friedman 經歷過的那段經驗，當時你受到這個 AI 一波一波帶來的令人不安的心理稽核。就像是，對，如果我們也有那種經驗，但方向和你剛才說的相反呢？也就是說，它實際上增強了你的自信，也讓你理解到世界是可塑的，而且如果你夠用力去推動它，用足夠的能量與衝勁去追求，你確實能改變你周遭的世界。- 是的，我認為最傑出的創業家確實展現了這一點：他們夢想遠大，實現了，然後又夢想得更大。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2592s" target="_blank" rel="noopener noreferrer">43:12</a> 然後也許他們會為此努力大約十年，但如果達成了，就會再夢想得更大。像 Elon 顯然就是這方面的好例子。我認為 Mark 也是很好的例子。但我認為許多代表性的創業家，這有點像是他們的親身經歷，而我覺得每個人都應該有某種版本的這種經驗。而我認為有點令人惋惜的是，對大多數人來說，你有遠大的夢想、遠大的想法。你進入企業職場。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2624s" target="_blank" rel="noopener noreferrer">43:44</a> 你有點變成了殭屍。也許某個時候你想去追求你的夢想，但那真的非常非常困難，因為你有各種牽絆。你可能有家庭，也許還有……不管是什麼，幾乎就像你陷入了這種殭屍般的狀態。- 在我們談 Scale AI，以及你和 Meta 的合作，還有你當時做出那個決定之前，我還想再問 Muse 的一件事。但在你寫的這篇文章，或這篇短文裡，我很喜歡你說的一句話。你說：「直到現在，世界一直是由少數狂熱者塑造的，他們想辦法讓自己的渴望成真。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2657s" target="_blank" rel="noopener noreferrer">44:17</a> 但我們從來沒有見過每個人的能動性都被全面啟動的人類。」- 我認為我所描述的這個世界所承諾的，是每個人都能在一生中逐步提升能動性，並且有能力實現他們的渴望與夢想。我認為那個世界看起來瘋狂，而且是很好的那種瘋狂。就像，我認為這會非常有意思。它會很有藝術感，很酷，你會走進世界上不同的角落，而且會非常多元，只是要去想像那會是什麼樣子，會有點瘋狂，</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2692s" target="_blank" rel="noopener noreferrer">44:52</a> 因為在豐沛智慧的加持下，數十億人突然間真的都擁有了讓驚人事物成真的資源。我認為這就是承諾的一部分。就像，我覺得我腦中想像的幾乎就是《瑞克和莫蒂》裡的「Interdimensional Cable」，只是不知怎麼地真的實現在人類身上。這可能真的非常棒。- 所以，我一直聽到那部影集裡的一句台詞：「宇宙會吞噬聰明人。」</p>
+<h2 id="sec-12">章節 12：Mark 改變一切的電話（45:22）</h2>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2722s" target="_blank" rel="noopener noreferrer">45:22</a> 好，我想回到前面。我個人好奇的是，你創立了 Scale AI，現在也在經營 Scale AI，然後有一天 Mark Zuckerberg 聯絡你，說：「嘿……」我猜他說的是：「嘿，我想跟你聊聊。」你能談談這件事嗎？- 是的，我想確切的訊息大概是：「嘿，你有時間通個電話嗎？」- 你之前和 Mark 有交情嗎？你們有相處過嗎？那背景是什麼？- 我有一位朋友，這個人是 Alex Schultz，我認識他已經很多很多年了，那時 Scale 大概才一歲。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2754s" target="_blank" rel="noopener noreferrer">45:54</a> 我是在舊金山認識他的。他目前是 Meta 的首席資料長，但長年擔任 Meta 的高階主管副手，他把我介紹給 Mark，我想大概是在 2021 年或 2022 年，為了聊 AI。因為我認為那時候 Mark 對 AI 越來越有興趣。在 Scale，我們在 AI 方面做了很多事情。我記得安排第一次會面大概花了一年。從介紹到會議排定，我想整整花了一年。- 為什麼？- Mark 的行程明顯排得非常滿，有大量不同的事情要處理，而且他也非常擅長排定優先順序。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2792s" target="_blank" rel="noopener noreferrer">46:32</a> 就像，他會把很多時間花在真正非常非常重要的事情上，某種程度上，甚至是花太多時間在真正非常非常重要的事情上。他能做到這點，同時又能當好爸爸、好伴侶，以及做其他所有事情，唯一的辦法就是無情地排定優先順序。在那之後，我又跟他談過幾次，也得到了他的建議。身為創辦人，能得到 Mark Zuckerberg 的建議，顯然是非常重大的事。而我記得當時，他寫了這些……就像，我會在 WhatsApp 上問他一個問題，然後他會寫很長的回覆，我真的很困惑。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2828s" target="_blank" rel="noopener noreferrer">47:08</a> 我心想：「他哪來的時間寫這麼長的回覆？」但我現在明白了，他寫東西非常快，也非常嚴謹。對於很多 WhatsApp 訊息，他都能很快寫出非常嚴謹、很長的回覆。這是他非常令人印象深刻的技能。- 這讓你能一窺他腦中正在想什麼。- 是的。- 對。- 對，他的腦袋轉得很快。Meta 是 Scale 的重要客戶，我會說在這次之前，我們大概每六個月左右才講一次話。也許那就是我們互動的頻率。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2861s" target="_blank" rel="noopener noreferrer">47:41</a> 然後，對，我想他當時打了電話來，而我認為一開始其實並不明顯最終會走向哪裡，因為第一次對話只是……那是在 Llama 4 之後，基本上是在問：「你覺得我們應該做什麼？」- 但為什麼這場對話發生在 Llama 4 之後，這點很重要？- Llama 4 並不在 Meta 想要的公司發展軌道上。我認為就公司內部而言，這無疑是令人失望的。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2891s" target="_blank" rel="noopener noreferrer">48:11</a> 而且，那時候 AI 也明顯變得越來越重要。很清楚，AI 對 Meta 的未來會非常關鍵。所以，是的，前幾次對話我們都是在電話上聊的，他基本上是在徵求我的建議：「你覺得我們應該做什麼？你覺得我們應該專注在什麼上？」- 我私下聽到關於他的情況是：他有一個非常瘋狂的……不是 Meta 的董事會，雖然董事會裡也有些人，他也會跟他們這樣互動，但他身邊有一群世界級的創業家，我也跟其中一些人聊過。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2922s" target="_blank" rel="noopener noreferrer">48:42</a> 他們會說：「你不了解；他一直在徵求建議。」- 是的。- 「他一直來找我們。他會說：『我生活中或工作上發生了這些事，你會怎麼做？』」然後他會一次又一次、不斷重複這樣做。- 對，我覺得這是相當令人佩服的特質，因為它需要謙遜 - 是的。- 很明顯，即使在他已經達成那麼多令人難以置信的成就之後，仍然持續這樣做。我的意思是，從他第一次聯繫我們，到我們宣布這筆交易，整個時間線大概是五、六週。速度相當快。- 世界級創業家的另一個共同點。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2954s" target="_blank" rel="noopener noreferrer">49:14</a> 我們在這個 podcast 上請過 Groq 的創辦人 Jonathan Ross。他第一次公開談論他與 Nvidia 達成的 200 億美元交易，就是在這個節目上。他說：「從 Jensen 第一通電話到錢進我的銀行帳戶，只花了三週。」- 對。太驚人了。我當時就有很多想法，想像如果我是他，會怎麼做，也會怎麼思考 Meta 的 AI 策略。我一開始說的其中一件事，就是我先前說過的，大致是：「嘿，我其實認為，因為 Meta 就淵源而言，專注於人們想做的事，因此在這波驚人的 AI 轉型中，它其實是最有特殊優勢的公司之一。」</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=2990s" target="_blank" rel="noopener noreferrer">49:50</a> 我寄給他很多很多想法，而這場對話也與此同時在另一條線上進行。像是：「喔，對，也許我們應該考慮看看有沒有合作的可能。」- 他這樣說的時候，你怎麼想？因為這對你來說並不可預測。- 不可預測，沒錯。整件事是一連串非常瘋狂的過程。當時我只是覺得：「喔，那很好」，但心裡想，怎麼可能……- 但你知道他們這樣說是什麼意思，對吧？他們想買下你。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3021s" target="_blank" rel="noopener noreferrer">50:21</a> 總是同一套說法，他們會說：「喔，我們得想辦法合作。」- 對，我當時還沒聽過那種教練式的建議。當時我明確感覺到的一件事是：嗯，甚至可能沒那麼合理。我個人當時覺得：嗯，也許他只是在試探或隨口一提，但這到底合不合理？- 你為什麼會覺得不合理？- 我的意思是，很明顯交易最後還是成了，所以我懂什麼？但……- 不，我是說當時。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3051s" target="_blank" rel="noopener noreferrer">50:51</a> 現在我們知道發生了什麼，但我非常好奇你在經歷這一切時的想法。像是你說的：「喔，對……」你當時說這像是：「這不合理。」像是，為什麼會不合理？- 退一步看，很明顯，Meta 最具代表性的收購是 Instagram 和 WhatsApp，這些都是非常清楚、由產品邏輯驅動的決策。Scale 深耕的是企業與政府銷售……</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3082s" target="_blank" rel="noopener noreferrer">51:22</a> 這是與 Meta 完全不同類型的業務。所以，我當時認為合理的邏輯是：如果 Meta 想進入那些領域……那麼我想，那可能才是說得通的產業邏輯。但這次不是那樣，因為我認為 Mark 顯然主要是想把 Llama 計畫，或他整體的 AI 計畫，推上……- 他要的是人才。- 對，他要的是人才。很多時候這件事都籠罩著迷霧，不太清楚。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3113s" target="_blank" rel="noopener noreferrer">51:53</a> - 什麼時候變得清楚的？是在錢進帳之後嗎？- 我們開始談數字時，我心想：「哇，好，行。」</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3124s" target="_blank" rel="noopener noreferrer">52:04</a> 那時候事情才變得比較清楚。- 一開始你覺得：「喔，這不合理。」然後你們繼續談，那他多快就說服你，這對你來說是一條好路？</p>
+<h2 id="sec-13">章節 13：從 Scale 到 Meta（52:13）</h2>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3133s" target="_blank" rel="noopener noreferrer">52:13</a> - 其中有一部分是：「哇，這是一個非常有意思的交易架構。」我們最後敲定了這筆交易：Meta 投資並持有 Scale 49% 的股份。Scale 繼續營運。我和幾位同事加入了 Meta。我當時有點難以置信的是，這是一種很奇怪的交易，但我認為它確實是一個非常有意思的四贏局面，可以這樣說。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3166s" target="_blank" rel="noopener noreferrer">52:46</a> Scale 的股東是贏家，因為 Scale 所有股東都拿到很好的條件，獲益良多。Scale 會繼續前進，我真心相信 Scale 最好的日子還在前頭。- 我想問你的是，或者說我個人感興趣的是：好，他能不能跟你解釋這件事，讓你在一通電話內就轉而認同那個觀點？是不是就像：「等等，等等，Mark，這他媽的也太瘋狂了。我得再想幾天。」像是，盡可能把這個過程解釋清楚。- 好幾週都在想：「這太瘋狂了。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3197s" target="_blank" rel="noopener noreferrer">53:17</a> 這到底是不是真的？這到底合不合理？如果合理，我又該怎麼看待它？」當時主要的情緒比較像是：「這有點瘋狂。」接著，隨著我想得更多，又變成：「喔，我其實得決定到底要不要做這件事。」那個過程本身……就有很多對話，和 Scale 的同事、我們的投資人之間。像是，那一端也有很多有意思的對話。我的意思是，要放下或放棄你的心血結晶，顯然非常困難。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3229s" target="_blank" rel="noopener noreferrer">53:49</a> - 因為你投入 Scale 多久？多少年？- 對，從創立到……是九年。- 你還很年輕。你還不到 30 歲。- 對。- 所以這大約佔了你人生的三分之一。- Paul Graham 很早以前就常說一句話，大致是：「如果你把公司視為你畢生的事業，你的經營方式會有所不同。」我在做的整段時間裡，確實真心把 Scale 當成我畢生的事業。那是一段很艱難的情感歷程。然後我想，最終打動我的，是幾個因素的結合：哇，這是一個四贏的局面……</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3262s" target="_blank" rel="noopener noreferrer">54:22</a> 這對所有各方都是好交易。還有，就是這種……我看到了在 Meta 可能發生的潛力。而那時候，我認為 Meta 在 AI 方面，從很多方面看都確實像是有瑕疵的商品，而且或許不是做 AI 最有吸引力的地方，但我想，這反而激發了我創業者的那一面，我心想……- 因為你基本上可以重建它。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3292s" target="_blank" rel="noopener noreferrer">54:52</a> 這就像是實驗室的重新創立。- 對。這結果變得相當有意思的一點是，因為很明顯有大量工作要做，它確實為我開了路，讓我能從零開始建立很多東西，設定正確的原則，打造正確的文化。像是，它為我們創造了打造出驚人成果的條件。</p>
+<h2 id="sec-14">章節 14：從零重建 AI 實驗室（55:19）</h2>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3319s" target="_blank" rel="noopener noreferrer">55:19</a> - 你和 Mark 討論這件事時，是這樣談的嗎？像是：「嘿，我們這裡得重新開始。像是，很明顯，如果我們繼續走這條路，基本上就會把現有的東西全部丟掉，用完全不同層級的人才重做一遍。」你和他之間發生的，是這樣的對話嗎？看起來他要的不是小幅調整。你懂我的意思嗎？他就像是說：「喔，這完全行不通。如果行不通，那我們就把它徹底拆到地基，重新蓋。」對吧？- 那是一段不斷演變的對話，我想當時有……像是，我非常堅信的一點是，我認為 Elon 在他的職涯中多次展現過這一點，</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3356s" target="_blank" rel="noopener noreferrer">55:56</a> 也就是擁有一個小型、極度強悍、技術導向且非常扁平的團隊。如果這樣做，你就能非常非常快速地完成很多事。所以，這是我非常有信心的一點，我相信在 AI 領域這是正確的做法，尤其是當你必須做我們當時必須做的事，也就是非常非常快速地行動。我想一開始，這是我跟 Mark 常談的事情之一，我想他也很興奮。這最後成為我們整體策略的支柱之一，也就是：小型、非常扁平、高度技術導向的團隊，人才密度非常高。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3394s" target="_blank" rel="noopener noreferrer">56:34</a> 如果具備這些要素，你能行動得多快？- 從外部視角來看，Mark 就像是把整個彈匣都打光，我是這樣看待的，對吧？你有沒有讀過一本叫做《The Mind of Napoleon》的書？好。所以，《The Mind of Napoleon》於 1957 年出版。我是因為看到這次訪談才找到它。我想是 Tyler Cowen 訪談了 Sam Altman，我想那是 2019 年，他問他：「你今年讀過最重要的一本書是什麼？」他回答：「《The Mind of Napoleon》。」所以這本書很難找。我買了這本書。這本書共 300 頁，全都是 Napoleon 親口說的話，依主題整理，而他在書中一再談到：猶豫是致命的。但他說：「在你採取任何行動之前，要經過大量的審慎思考。」</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3428s" target="_blank" rel="noopener noreferrer">57:08</a> 他會從各個角度研究，確保自己做出正確的決定。我覺得這跟 Mark 的運作方式有某種呼應。他會做大量審慎思考，確保自己走在正確的路上，但一旦做出決定，他就會全力以赴。他就是把彈匣全部打光。我當時對正在發生的事，就是這種感受：他來找你，然後你們開始重建整個組織。- 我認為他真的內化了一個觀念：失敗不重要。重要的是你贏的時候、贏得多大，我認為這個整體概念讓他得以運作，</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3461s" target="_blank" rel="noopener noreferrer">57:41</a> 我認為，在很多情況下，他真的毫無畏懼，因為我認為他非常習慣承擔大量風險。- 他有一句很棒的話：「在一個時時刻刻都在變化的世界裡，最大的風險就是不冒任何風險。」- 對，沒錯。我認為他把這點內化得相當深。像是，確實存在某些世界版本，在某種意義上 Meta 會更像 Google。只是會更緩慢、更官僚，作為一家公司看起來會很不一樣，但我認為他，因為他把這些教訓內化得很深，所以讓這家公司保持動態、運轉，充滿活力。</p>
+<h2 id="sec-15">章節 15：從創辦人到教練（58:13）</h2>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3493s" target="_blank" rel="noopener noreferrer">58:13</a> - 請跟我說明一下，你作為……時的做法有什麼差異。像是，你是創辦人，你在經營 Scale。現在你要重新創立這個實驗室、和 Mark 共事，談談你在這兩種環境中處理工作的不同方式。- 在 Scale，我真正內化的一件事，我甚至不記得這建議是從哪來的，但那有點像是這類觀念：如果你想當個好創辦人，你就必須能做每一個職位的工作。對公司裡每一件小事該怎麼發生、該怎麼運作，我都有非常強烈的看法，</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3526s" target="_blank" rel="noopener noreferrer">58:46</a> 結果，這家公司很大程度上是我的努力與我的觀點所打造出來的產物，這點以各種方式體現在整家公司中，但也讓我在很大程度上成為瓶頸。這對公司來說有利有弊。確實，我認為，如果你要創立一家公司，而這是你第一次創業，你絕對應該採取那種做法，因為這樣成功的機率會比不採取那種做法高得多。- Scale 是你的第一家公司嗎？- 對，Scale 是我的第一家公司。- 太不可思議了。- 對。但在 Meta，那是非常不同的任務，因為我們必須在極短的時間內完成非常多的事。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3563s" target="_blank" rel="noopener noreferrer">59:23</a> 像是，我在實驗室裡沒有那種奢侈條件，能夠所謂「做每一個職位的工作」。我當然不是 AI 研究員。我也不是產品設計師。我並不具備所有對組織成功至關重要的那些角色。所以，在 Meta，我確實採用了這套理念，就是：我們如何打造一個環境，能夠招募到出色的人才？</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3595s" target="_blank" rel="noopener noreferrer">59:55</a> 那就像是頭號任務：招募跨各個領域、在各自專業頂尖的卓越人才。- 你認為你為什麼能在 Meta 做到這點？是不是只是因為你們有更多資源？為什麼你們做得到？- 我認為 MSL 創立時很有魅力、很吸引人的一點是，是有機會從零開始打造一個實驗室，而且是用非常</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3625s" target="_blank" rel="noopener noreferrer">60:25</a> 真的非常小的團隊；我們對要前進的方向有很強的觀點，也就是個人超級智慧，我認為這引起了很多人的共鳴。我認為每個做 AI 的人都希望它能幫助人，最終對他們的媽媽、奶奶或爺爺有意義。希望它對世界上的每一個人都有意義。因為我們是借助 Meta 的資源來做這件事，所以有機會……我們不會受限於算力。我們不會受限於基礎設施。我們不會受限於分發。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3657s" target="_blank" rel="noopener noreferrer">60:57</a> 我們也不會受限於新創公司常受限的那些事情，但這是一個機會，能真正打造出你可以留下印記、並能大力影響與塑造的東西。我認為這對很多人來說相當令人興奮。- 所以這就是為什麼他選擇花下驚人的大筆金錢，看起來像是驚人的一大筆錢，來招募一批頂尖人才，因為他知道這些頂尖人才接著會再招募其他頂尖人才。但你需要以此作為起點，對吧？ - 對。我認為關於這一部分，一個或許較少被注意到的地方是，OpenAI 和 Anthropic 的股價大幅上漲。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3698s" target="_blank" rel="noopener noreferrer">61:38</a> 所以恰好的情況是 如果你看這些人留在 OpenAI 或 Anthropic 會賺多少，那也是一大筆錢。所以我認為對很多人才來說，就薪酬而言，在很多方面最後大致是打平的。但很明顯，我認為情況有點類似。我們很多人常常沒有想過，早期員工 或這些實驗室的早期研究人員，他們持有的股票大幅增值後，薪酬是什麼樣子。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3732s" target="_blank" rel="noopener noreferrer">62:12</a> 我們從一開始就完全基於一個信念：要擁有並聘用最聰明的人才。這是其中一點。設定清楚的北極星，也就是個人超級智慧這兩件事。我們要如何打造一個環境，讓人們能發揮最佳表現？在 Meta 和 MSL，我做的更多是所謂「傳統管理」，因為這些是我非常在意的事情，也就是我要如何打造一個環境，讓這些傑出、非常特別的人才都能運作，並充分展現他們的才華？</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3767s" target="_blank" rel="noopener noreferrer">62:47</a> 我想得多得多，在某些方面幾乎像是一位教練；相較之下，在 Scale 時就很不一樣。我是作者型創作者（auteur）。我就是那個必須讓自己的觀點貫穿我們所做一切的人。- 多談談你覺得自己像教練是什麼意思。- 我認為我的工作是：第一，幫忙設定北極星，以及我們想前往的方向，也就是我再次強調的個人超級智慧、在消費者 AI 領域勝出，以及打造對每個人都有意義的 AI。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3799s" target="_blank" rel="noopener noreferrer">63:19</a> 接著在團隊中發掘特別的人才，並給他們環境與資源，讓他們能最充分地展現那份才華。我認為大公司常做錯的一件事是，大多數大公司裡其實都有傑出的人才，但他們並未被授權去發揮最佳表現，這也就是為什麼他們常常離開，去小公司、自己創業，或做其他任何可能的事。- 你先前提到 Jeff Bezos 的股東信。那也是他會反覆強調的事。在我讀過的所有關於他的書裡，還有股東信，都提到：「如果你有優秀的人才卻無法打造，他們就會離開。」</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3832s" target="_blank" rel="noopener noreferrer">63:52</a> - 對，沒錯。而 AI 是非常特別的東西。我認為「研究」這個詞現在感覺幾乎沒有意義了，但依照定義，人類並不知道這些模型能達到什麼極限，也不知道能用它們做哪些事。它們確實是我們並不是非常了解的未知產物。所以，這確實是科學與研究。而我們正在探索這項技術能做到什麼極限，以及能打造出哪些東西。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3866s" target="_blank" rel="noopener noreferrer">64:26</a> 這是一個需要大量試錯的過程。它需要傑出的人才具備極為深刻的洞察力。這類事情不能把它當成營運負擔很重的流程來思考。人們需要空間、時間和資源，才能發揮最佳表現。而我認為這一點可以從很多面向來看，對吧？我認為 Nat Friedman 絕對非常傑出，正如我先前提到的，Muse 的很大一部分</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3897s" target="_blank" rel="noopener noreferrer">64:57</a> 如果說有哪一個人的單一觀點貫穿了 Muse，那就是 Nat。讓他處於能充分表達這一切的位置，這很重要。然後我們還有一些傑出的研究人員。他們有非常、非常令人興奮的想法。我們要如何打造一個環境，讓他們能探索這些想法？其中大多數不會成功，有些會非常成功。那些成功的案例足以支撐所有的投資。所以，可以說有兩種問題，而這個類比就是鑽石開採或蓋摩天大樓，</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3929s" target="_blank" rel="noopener noreferrer">65:29</a> 這取決於你所做事情的報酬分布為何。所以，有些領域的分布是極端的冪律（power law）分布。大部分你做的事情可能有點沒用，但有些事情的價值，真的可能是其他所有事情的一百萬倍。我認為創投是一個很好的「鑽石開採」式產業，可以讓你有點概念。關鍵就在於能夠辨識出特別的想法，並把它們貫徹到底。- 這很容易做到。</p>
+<h2 id="sec-16">章節 16：19 歲生日派對的未來富豪（65:55）</h2>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3956s" target="_blank" rel="noopener noreferrer">65:56</a> 就去你的 19 歲生日派對吧。- 對。我是說，這真是難以置信。- 對於不知道我剛才在提什麼的聽眾，能否簡短談一下，你 19 歲生日派對上都有誰，以及如果他們只是投資桌上的每一個人，為什麼那會是個好的投資？- 這件事想起來真的很瘋狂。我 19 歲生日那時，我是 MIT 的大一新生。那是在一月。我當時在一家名為 HRT 的交易公司做「winternship」，也就是冬季實習。當時我們大約有 10 或 12 人，幾乎全都是哈佛或麻省理工的學生。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=3990s" target="_blank" rel="noopener noreferrer">66:30</a> 我們大多數人先前就已在各種數學、科學或電腦科學競賽中認識彼此。其他人包括 Jeffrey Yan，他後來創辦了 Hyperliquid。- 是的。 - 非常成功。Scott Wu 後來創辦了 Cognition，非常成功。還有一位是 Jesse Zhang，後來創辦了 Decagon，同樣相當成功。另一位是 Vickie Ye，我認為是非常傑出的研究人員，目前在 Anthropic 工作。每個人都極具才華。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=4020s" target="_blank" rel="noopener noreferrer">67:00</a> 我最近其實和 HRT 的創辦人聊過，順帶一提，HRT 現在的表現極為亮眼。- HRT 是做什麼的？- HRT 是一家自營交易公司。- 好。 - 也就是說，他們用自己的錢交易。在 2026 年第二季，營收有 110 億（11 billion），我想據報導的獲利是 80 億（8 billion）。我認為 HRT 的員工不到 1000 人。我是說，真是難以置信。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=4051s" target="_blank" rel="noopener noreferrer">67:31</a> 但我最近和 HRT 的創辦人見面，他們提到：「對，我們開始做一些私人投資。」我就說：「就投資實習生吧。」所有實習生都能拿到種子輪投資。- 很棒。- 我從小就做數學、科學、電腦科學競賽和奧林匹亞競賽，並認識了來自美國各地、各式各樣參加這類活動的人。看到當年一起參加競賽的人變得如此成功，真是有些不可思議。</p>
+<h2 id="sec-17">章節 17：鑽石開採與蓋摩天大樓（68:04）</h2>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=4084s" target="_blank" rel="noopener noreferrer">68:04</a> - 你們所有人在接下來幾十年會做出什麼事，一定會很引人入勝。在我打斷你之前，關於鑽石開採和摩天大樓的部分，你還有更多要說的嗎？- 基本上就是，它是不是冪律式的報酬，有些東西的回報真的是投資額的一百萬倍，還是比較像蓋摩天大樓？我會把資料標註或資料相關業務描述成比較像這樣，也就是……Amazon Prime 配送是另一個例子，其報酬相當線性，你必須發展出一套流程，讓自己在執行上非常、非常出色。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=4116s" target="_blank" rel="noopener noreferrer">68:36</a> 如果是在蓋摩天大樓，那就是非常重營運的業務，關鍵在於從流程中榨取每一分效率，你只要看著它，然後弄清楚，「我這樣做可以提升 2% 的效率，那樣做再提升 1%，另一種做法再提升 0.5%。」你就是要盡力從中榨取每一分最佳化。而鑽石開採則是，你有點像是在說：「嘿，大家，」「去吧，把你們所有瘋狂的點子都試試看。」而你只是在培育那些看起來有前景的想法。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=4149s" target="_blank" rel="noopener noreferrer">69:09</a> - 你覺得你現在在 Meta 做的就是這件事？- 我覺得我現在在 Meta 做的就是這件事，而一般來說，蓋摩天大樓那類工作，是我當時在 Scale 所做的事。這就是一個很大的典範差異。</p>
+<h2 id="sec-18">章節 18：為何有 200 多位直屬下屬（69:21）</h2>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=4161s" target="_blank" rel="noopener noreferrer">69:21</a> - 回到教練那個話題，還有你現在在 Meta 基本上是如何管理，與你在 Scale 時的差異，你為什麼會有這麼多直屬下屬？你大概有 100 個直屬下屬嗎？有多少直屬下屬？- 對。我想是超過 200 個，對。- 這是怎麼做到的？為什麼？- 回到這點，這是 MSL 創立時的核心論點之一，以及我們想做的事，也就是重建這個實驗室，核心問題是：要如何擁有非常、非常高的人才密度？要如何讓它成為這些傑出人才能發揮最佳表現的地方？</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=4192s" target="_blank" rel="noopener noreferrer">69:52</a> 而要如何打造一個以技術為核心的組織，讓技術人員能發揮最佳表現，並有機會真正投入他們的畢生事業？圍繞這點的其中一個設計原則，就是讓組織非常扁平。實際上，我們聘進這個名為 TBD 的團隊的所有研究人員都直接向我報告，這更像是一種表態：這是反官僚主義的。TBD 真的就是反官僚主義。重點是，我們聘請的是傑出人才，而你們都清楚證明了你們能做出非常傑出的工作。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=4228s" target="_blank" rel="noopener noreferrer">70:28</a> 你們在職涯中就已經做過了。所以，我不需要事事插手管你們，才能做出傑出的工作。你們自己就能做到。我們需要技術領導，所以你們當中有些人將負責為各自的小組設定清楚的技術方向，而我們採用一種 pod 結構，有多個 pod，各 pod 的技術負責人會在技術決策意見分歧時做出裁定。所以目前已有一套技術領導架構。但就所謂的「人員管理」角度或官僚體制角度而言，我們就是反官僚主義。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=4260s" target="_blank" rel="noopener noreferrer">71:00</a> 而另一部分是，我們確實會做很多團體決策。我們想要辯論，因為這是一個人才密度非常高的傑出團隊。我們希望進行這類對話，大家一起討論我們認為正確的方向。實驗室裡每個人都做過傑出的事情。我們想聽到所有這些意見。我們希望得出大家都認為是最佳前進方向的結論。所以這無疑是一種不尋常的團隊運作方式，如果我說自己是管理 200 多人的最佳主管，那我就是在說謊。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=4292s" target="_blank" rel="noopener noreferrer">71:32</a> 但重點之一是，他們並不需要主管。他們需要的是好的環境。他們每個人都很傑出。他們每個人能力都極強。他們只需要空間去大展身手。- 對，所以或許你不算教練，但你某種程度上是優質環境的守護者，讓他們能做出出色的工作。- 對，沒錯。- Alex，今天真的很棒。謝謝你抽空。- 對，謝謝你。- 聊得很愉快。- 希望你們喜歡這集節目。請記得在你收聽的平台訂閱並留下評論，也別忘了收聽我的另一個 podcast，Founders。近十年來，我近乎執迷地閱讀了超過 400 本歷史上最偉大創業家的傳記，尋找能用在你工作上的點子。</p>
+<p><a href="https://www.youtube.com/watch?v=S6l3aRsecuE&amp;t=4328s" target="_blank" rel="noopener noreferrer">72:08</a> 你在這個節目裡聽到的大多數來賓，最初都是透過 Founders 找到我的。</p>
+</article></main>
+<footer>
+<p>本頁為非官方繁體中文翻譯，由 AI 模型翻譯與審校，未經人工校稿，英文來源為機器字幕。原節目版權屬 David Senra 與其節目，僅供閱讀與研究；若有出入，以原片為準。</p>
+</footer>
+</div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="圖片放大檢視"><button type="button" aria-label="關閉放大檢視">關閉（Esc）</button></div>
+<script>
+(function(){
+  var box=document.getElementById('lightbox'), big=box.querySelector('img')||box.appendChild(document.createElement('img')), btn=box.querySelector('button'), last=null;
+  function open(img){last=img;big.src=img.currentSrc||img.src;big.alt=img.alt;box.classList.add('is-open');btn.focus();}
+  function close(){box.classList.remove('is-open');big.removeAttribute('src');if(last){last.focus();}}
+  document.querySelectorAll('figure img').forEach(function(img){
+    img.addEventListener('click',function(){open(img);});
+    img.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(img);}});
+  });
+  box.addEventListener('click',function(e){if(e.target===box||e.target===btn){close();}});
+  document.addEventListener('keydown',function(e){
+    if(!box.classList.contains('is-open'))return;
+    if(e.key==='Escape'){close();}
+    if(e.key==='Tab'){e.preventDefault();btn.focus();}
+  });
+})();
+</script>
+</body>
+</html>
